@@ -1,0 +1,34 @@
+{
+  "name": "netlify-ru",
+  "version": "1.0.0",
+  "description": "Russian localization suite for Netlify Dashboard app.netlify.com (Browser Extension MV3 + Tampermonkey Userscript) with instant EN | RU toggle",
+  "keywords": [
+    "netlify",
+    "netlify-dashboard",
+    "russian",
+    "localization",
+    "l10n",
+    "i18n",
+    "rusifikator",
+    "русификатор",
+    "локализация",
+    "browser-extension",
+    "manifest-v3",
+    "userscript",
+    "tampermonkey"
+  ],
+  "homepage": "https://github.com/PrudnikovMS/netlify-ru#readme",
+  "bugs": {
+    "url": "https://github.com/PrudnikovMS/netlify-ru/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PrudnikovMS/netlify-ru.git"
+  },
+  "license": "MIT",
+  "author": "prud (PrudnikovMS)",
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node test/run-tests.cjs"
+  }
+}
